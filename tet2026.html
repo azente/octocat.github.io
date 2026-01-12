@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Năm Mới 2026 - Tết Bính Ngọ</title>
+    <meta name="description" content="Chúc Mừng Năm Mới 2026 - Lì Xì May Mắn">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: url('bg.jpg') no-repeat center center fixed;
+            background-size: contain;
+            background-color: #1a0a0a;
+            font-family: 'Quicksand', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Credit footer */
+        .credit {
+            position: fixed;
+            bottom: 15px;
+            right: 20px;
+            z-index: 50;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 8px 16px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .credit a {
+            color: #FFD700;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .credit a:hover {
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+        }
+
+        /* Overlay gradient */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(139, 0, 0, 0.3), rgba(255, 215, 0, 0.2));
+            z-index: 0;
+        }
+
+        /* Hiệu ứng pháo hoa */
+        .firework {
+            position: fixed;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            animation: firework 1.5s ease-out infinite;
+            z-index: 1;
+        }
+
+        @keyframes firework {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(20);
+                opacity: 0;
+            }
+        }
+
+        /* Container chính */
+        .container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* Tiêu đề */
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .title h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: #FFD700;
+            text-shadow:
+                3px 3px 6px rgba(0, 0, 0, 0.5),
+                0 0 30px rgba(255, 215, 0, 0.8),
+                0 0 60px rgba(255, 215, 0, 0.5);
+            margin-bottom: 10px;
+        }
+
+        .title h2 {
+            font-size: 1.8rem;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-weight: 600;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Bao lì xì */
+        .envelope-container {
+            perspective: 1000px;
+            cursor: pointer;
+            margin: 20px;
+        }
+
+        .envelope {
+            width: 220px;
+            height: 340px;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.3s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .envelope:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* Phần thân bao lì xì */
+        .envelope-body {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, #DC143C 0%, #B22222 50%, #8B0000 100%);
+            border-radius: 15px;
+            position: relative;
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.4),
+                inset 0 2px 10px rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+        }
+
+        /* Họa tiết trang trí */
+        .envelope-body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.1) 0%, transparent 30%),
+                radial-gradient(circle at 80% 70%, rgba(255, 215, 0, 0.1) 0%, transparent 30%);
+            pointer-events: none;
+        }
+
+        /* Viền vàng */
+        .envelope-border {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            border: 2px solid rgba(255, 215, 0, 0.5);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+
+        /* Nắp bao lì xì */
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(180deg, #FF6347 0%, #DC143C 100%);
+            clip-path: polygon(0 0, 100% 0, 100% 30%, 50% 100%, 0 30%);
+            transform-origin: top center;
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            z-index: 2;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .envelope-flap::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle, #FFD700 0%, #FFA500 100%);
+            border-radius: 50%;
+            box-shadow:
+                0 0 20px rgba(255, 215, 0, 0.8),
+                inset 0 -5px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Chữ trên bao */
+        .envelope-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 1;
+        }
+
+        .envelope-text .main-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .envelope-text .sub-text {
+            font-size: 1rem;
+            color: rgba(255, 215, 0, 0.8);
+            letter-spacing: 2px;
+        }
+
+        /* Hướng dẫn */
+        .hint {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255, 215, 0, 0.7);
+            font-size: 0.9rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* Modal lời chúc */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.5s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .wish-card {
+            background: linear-gradient(135deg, #FFF8DC 0%, #FFFACD 50%, #FFE4B5 100%);
+            width: 90%;
+            max-width: 500px;
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            transform: scale(0.5) rotateY(180deg);
+            opacity: 0;
+            transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            box-shadow:
+                0 30px 80px rgba(0, 0, 0, 0.5),
+                0 0 100px rgba(255, 215, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wish-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #DC143C, #FFD700, #DC143C);
+        }
+
+        .wish-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #DC143C, #FFD700, #DC143C);
+        }
+
+        .modal-overlay.active .wish-card {
+            transform: scale(1) rotateY(0);
+            opacity: 1;
+        }
+
+        .wish-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: bounce 1s ease infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .wish-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: #DC143C;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .wish-message {
+            font-size: 1.3rem;
+            color: #8B4513;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .wish-author {
+            font-style: italic;
+            color: #CD853F;
+            font-size: 1.1rem;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #DC143C, #B22222);
+            border: none;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .close-btn:hover {
+            transform: rotate(90deg) scale(1.1);
+            background: linear-gradient(135deg, #FF6347, #DC143C);
+        }
+
+        /* Hiệu ứng confetti */
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            z-index: 101;
+            pointer-events: none;
+        }
+
+        /* Đèn lồng */
+        .lantern {
+            position: fixed;
+            width: 60px;
+            height: 80px;
+            animation: sway 4s ease-in-out infinite;
+            z-index: 5;
+        }
+
+        .lantern-body {
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at center, #FF6347 0%, #DC143C 70%, #B22222 100%);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            box-shadow:
+                0 0 30px rgba(255, 99, 71, 0.8),
+                inset 0 0 20px rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+
+        .lantern-body::before {
+            content: '福';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 1.5rem;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .lantern-top {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 10px;
+            background: linear-gradient(180deg, #FFD700, #FFA500);
+            border-radius: 5px 5px 0 0;
+        }
+
+        .lantern-bottom {
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 25px;
+            background: #DC143C;
+        }
+
+        .lantern-tassel {
+            position: absolute;
+            bottom: -45px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 25px;
+            background: linear-gradient(180deg, #FFD700 0%, #FFA500 100%);
+            clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+        }
+
+        @keyframes sway {
+
+            0%,
+            100% {
+                transform: rotate(-5deg);
+            }
+
+            50% {
+                transform: rotate(5deg);
+            }
+        }
+
+        .lantern:nth-child(1) {
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .lantern:nth-child(2) {
+            top: 15%;
+            right: 8%;
+            animation-delay: 1s;
+        }
+
+        /* Hoa mai rơi */
+        .petal {
+            position: fixed;
+            width: 15px;
+            height: 15px;
+            background: radial-gradient(ellipse at center, #FFD700 0%, #FFA500 100%);
+            border-radius: 50% 0 50% 50%;
+            animation: fall linear infinite;
+            z-index: 2;
+            opacity: 0.8;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) rotate(0deg);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 0.8;
+            }
+
+            90% {
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: translateY(110vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .title h1 {
+                font-size: 2.5rem;
+            }
+
+            .title h2 {
+                font-size: 1.2rem;
+            }
+
+            .envelope {
+                width: 180px;
+                height: 280px;
+            }
+
+            .envelope-text .main-text {
+                font-size: 2rem;
+            }
+
+            .wish-card {
+                padding: 40px 25px;
+            }
+
+            .wish-title {
+                font-size: 2.2rem;
+            }
+
+            .wish-message {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Đèn lồng -->
+    <div class="lantern">
+        <div class="lantern-top"></div>
+        <div class="lantern-body"></div>
+        <div class="lantern-bottom"></div>
+        <div class="lantern-tassel"></div>
+    </div>
+    <div class="lantern">
+        <div class="lantern-top"></div>
+        <div class="lantern-body"></div>
+        <div class="lantern-bottom"></div>
+        <div class="lantern-tassel"></div>
+    </div>
+
+    <!-- Container chính -->
+    <div class="container">
+        <div class="title">
+            <h1>✨ Chúc Mừng Năm Mới ✨</h1>
+            <h2>🐍 Tết Ất Tỵ 2026 🐍</h2>
+        </div>
+
+        <div class="envelope-container" onclick="openEnvelope()">
+            <div class="envelope" id="envelope">
+                <div class="envelope-body">
+                    <div class="envelope-border"></div>
+                    <div class="envelope-text">
+                        <span class="main-text">Lì Xì</span>
+                        <span class="sub-text">MAY MẮN</span>
+                    </div>
+                    <span class="hint">👆 Nhấn để mở</span>
+                </div>
+                <div class="envelope-flap" id="flap"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal lời chúc -->
+    <div class="modal-overlay" id="modal" onclick="closeModal(event)">
+        <div class="wish-card" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div class="wish-icon">🧧</div>
+            <h2 class="wish-title">Năm Mới An Khang</h2>
+            <p class="wish-message">
+                Chúc bạn năm mới <strong>Ất Tỵ 2026</strong> tràn đầy niềm vui và hạnh phúc!<br><br>
+                🌸 Sức khỏe dồi dào<br>
+                💰 Tài lộc thịnh vượng<br>
+                ❤️ Gia đình hạnh phúc<br>
+                🎯 Vạn sự như ý<br>
+                ✨ Công thành danh toại
+            </p>
+            <p class="wish-author">~ Với tình yêu thương ~</p>
+        </div>
+    </div>
+
+    <script>
+        // Mở bao lì xì
+        function openEnvelope() {
+            const flap = document.getElementById('flap');
+            const modal = document.getElementById('modal');
+
+            // Mở nắp bao
+            flap.style.transform = 'rotateX(-180deg)';
+
+            // Hiển thị modal sau khi mở nắp
+            setTimeout(() => {
+                modal.classList.add('active');
+                createConfetti();
+                createFireworks();
+            }, 800);
+        }
+
+        // Đóng modal
+        function closeModal(event) {
+            if (event && event.target !== event.currentTarget && !event.target.classList.contains('close-btn')) {
+                return;
+            }
+            const flap = document.getElementById('flap');
+            const modal = document.getElementById('modal');
+
+            modal.classList.remove('active');
+
+            setTimeout(() => {
+                flap.style.transform = 'rotateX(0)';
+            }, 500);
+        }
+
+        // Tạo confetti
+        function createConfetti() {
+            const colors = ['#FFD700', '#DC143C', '#FF6347', '#FFA500', '#FF69B4', '#00FF00'];
+
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.top = '-10px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+                    if (Math.random() > 0.5) {
+                        confetti.style.borderRadius = '50%';
+                    }
+
+                    document.body.appendChild(confetti);
+
+                    // Animation
+                    let posY = -10;
+                    let posX = parseFloat(confetti.style.left);
+                    let rotation = 0;
+                    let speedY = 2 + Math.random() * 3;
+                    let speedX = (Math.random() - 0.5) * 4;
+                    let speedRotation = (Math.random() - 0.5) * 10;
+
+                    const animate = () => {
+                        posY += speedY;
+                        posX += speedX;
+                        rotation += speedRotation;
+
+                        confetti.style.top = posY + 'px';
+                        confetti.style.left = posX + 'vw';
+                        confetti.style.transform = `rotate(${rotation}deg)`;
+
+                        if (posY < window.innerHeight) {
+                            requestAnimationFrame(animate);
+                        } else {
+                            confetti.remove();
+                        }
+                    };
+
+                    requestAnimationFrame(animate);
+                }, i * 20);
+            }
+        }
+
+        // Tạo pháo hoa
+        function createFireworks() {
+            const colors = ['#FFD700', '#DC143C', '#FF6347', '#FFA500', '#FF1493'];
+
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const firework = document.createElement('div');
+                    firework.className = 'firework';
+                    firework.style.left = (20 + Math.random() * 60) + 'vw';
+                    firework.style.top = (10 + Math.random() * 40) + 'vh';
+                    firework.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    firework.style.boxShadow = `0 0 20px ${firework.style.backgroundColor}`;
+
+                    document.body.appendChild(firework);
+
+                    setTimeout(() => {
+                        firework.remove();
+                    }, 1500);
+                }, i * 300);
+            }
+        }
+
+        // Tạo hoa mai rơi
+        function createPetals() {
+            setInterval(() => {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                petal.style.left = Math.random() * 100 + 'vw';
+                petal.style.animationDuration = (5 + Math.random() * 5) + 's';
+
+                document.body.appendChild(petal);
+
+                setTimeout(() => {
+                    petal.remove();
+                }, 10000);
+            }, 500);
+        }
+
+        // Khởi tạo hiệu ứng
+        createPetals();
+
+        // Tạo pháo hoa nền định kỳ
+        setInterval(() => {
+            const firework = document.createElement('div');
+            firework.className = 'firework';
+            firework.style.left = Math.random() * 100 + 'vw';
+            firework.style.top = Math.random() * 50 + 'vh';
+            const colors = ['#FFD700', '#DC143C', '#FF6347'];
+            firework.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            firework.style.boxShadow = `0 0 15px ${firework.style.backgroundColor}`;
+
+            document.body.appendChild(firework);
+
+            setTimeout(() => {
+                firework.remove();
+            }, 1500);
+        }, 3000);
+    </script>
+
+    <!-- Credit -->
+    <div class="credit">
+        <a href="https://nguyen.vn" target="_blank">✨ by nguyen</a>
+    </div>
+</body>
+
+</html>
